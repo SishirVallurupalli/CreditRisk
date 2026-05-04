@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    background-color: #000000;
+    /* or #000 for pure black */
+    color: #ffffff;
+    /* Optional: ensures text is visible */
+
+    /* MUI default font */
+}
